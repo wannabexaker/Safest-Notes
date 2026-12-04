@@ -49,3 +49,9 @@ graphify-out/
 
 # Local analysis cache (skill output — never commit)
 docs/
+
+# Kotlin compiler daemon data
+.kotlin/
+
+# Local-only working files
+/.scratch/
